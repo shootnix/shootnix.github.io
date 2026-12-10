@@ -1,4 +1,4 @@
-# Alex Poe
+# Alexander Ponomarev
 
 Personal site built with Jekyll and hosted on GitHub Pages.
 

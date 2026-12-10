@@ -8,7 +8,7 @@ layout: null
 <link href="{{ '/' | absolute_url }}" />
 <link href="{{ '/feed.xml' | absolute_url }}" rel="self" />
 <updated>{% assign latest = site.posts.first %}{{ latest.date | default: site.time | date_to_xmlschema }}</updated>
-<author><name>Alex Poe</name></author>
+<author><name>Alexander Ponomarev</name></author>
 {% for post in site.posts limit:20 %}
 <entry>
 <title>{{ post.title | xml_escape }}</title>

@@ -8,18 +8,18 @@
 {% if site.draft_site %}<meta name="robots" content="noindex,follow">{% endif %}
 <link rel="canonical" href="{{ page.url | absolute_url }}">
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
-<link rel="alternate" type="application/atom+xml" title="Alex Poe" href="{{ '/feed.xml' | relative_url }}">
+<link rel="alternate" type="application/atom+xml" title="Alexander Ponomarev" href="{{ '/feed.xml' | relative_url }}">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="mast wrap">
-<a class="brand" href="{{ '/' | relative_url }}">alex<span>.</span>poe</a>
+<a class="brand" href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
 <nav aria-label="Main navigation">
 <a href="{{ '/articles/' | relative_url }}" {% if page.url contains '/articles/' %}aria-current="true"{% endif %}>Articles</a>
 <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
 </nav>
 </header>
 <main class="wrap" id="main">{{ content }}</main>
-<footer class="wrap footer"><span>Alex Poe / shootnix</span><div><a href="https://github.com/shootnix">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">Atom</a></div></footer>
+<footer class="wrap footer"><span>Alexander Ponomarev / shootnix</span><div><a href="https://github.com/shootnix">GitHub</a><a href="{{ '/feed.xml' | relative_url }}">Atom</a></div></footer>
 </body>
 </html>
