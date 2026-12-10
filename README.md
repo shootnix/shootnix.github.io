@@ -1,21 +1,13 @@
 # Alex Poe
 
-Личный сайт на GitHub Pages. Jekyll собирается GitHub, отдельный сервер или Node не нужны.
+Personal site built with Jekyll and hosted on GitHub Pages.
 
-## Новая статья
+## Publish an article
 
-Скопируйте `_drafts/example.md` в `_posts/YYYY-MM-DD-slug.md`, замените заголовок, описание и текст. После коммита в main статья появится в архиве, на главной и в Atom. Пока текст лежит в `_drafts`, публичная сборка не включает его. Для английской статьи поменяйте `lang: ru` на `lang: en`.
+Copy `_drafts/example.md` to `_posts/YYYY-MM-DD-slug.md`. Update the title, summary, and text. Once the commit reaches main, GitHub Pages builds the site and includes the article on the homepage, in the archive, and in the Atom feed. Files left in `_drafts` aren’t included in the public build.
 
-## Фото и выход из черновика
+## Site settings
 
-Добавьте выбранные файлы в `assets/photos/`, затем запись в `_data/photos.yml`, например:
-```yaml
-- src: /assets/photos/wall.jpg
-  alt: Фактура старой кирпичной стены
-  caption: Подпись к фотографии
-```
-Уберите EXIF с координатами перед публикацией. Для разрешения индексации поменяйте `draft_site` в `_config.yml` на false. Пока сайт публичен по ссылке; noindex не является ограничением доступа.
+The draft is public by URL, with a `noindex` directive. Change `draft_site` to false in `_config.yml` when it’s ready for indexing.
 
-## Домен
-
-Источник Pages: main, корень. Когда появится домен, добавьте его через Settings → Pages → Custom domain, настройте DNS по инструкции GitHub, включите Enforce HTTPS и обновите `url` в `_config.yml`. [Инструкция GitHub](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).
+GitHub Pages publishes from the root of main. To use a custom domain, add it under Settings → Pages, configure DNS, enable HTTPS, and update `url` in `_config.yml`. See the [GitHub Pages custom domain guide](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site).

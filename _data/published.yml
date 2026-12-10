@@ -1,9 +1,9 @@
 - title: "Beyond Getters: Separating an Object from Its Representation"
-  description: "Как дать клиенту работать с объектом и не привязать его код к внутреннему устройству."
+  description: "Keeping an object’s public contract independent of its internal representation."
   url: https://okkama-lang.github.io/articles/okkama-caps/
 - title: "Identity, State, and Mutation: Rethinking the Object Model"
-  description: "Как объект может менять состояние без мутации самого объекта."
+  description: "Modeling state changes without mutating the original object."
   url: https://okkama-lang.github.io/articles/successors-object-model/
 - title: "Modeling Payment State Transitions with Okkama Successors"
-  description: "Пример переходов состояния на платёжном сценарии."
+  description: "A payment workflow modeled with explicit state transitions."
   url: https://okkama-lang.github.io/articles/successors-payment-transitions/

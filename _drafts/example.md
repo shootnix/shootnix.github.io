@@ -1,7 +1,7 @@
 ---
-title: Заголовок
-description: Одна фраза о статье.
-lang: ru
+title: Article title
+description: A short summary.
+lang: en
 ---
 
-Текст в Markdown.
+Write the article in Markdown.

@@ -1,5 +1,5 @@
 <ul class="reading">
 {% for post in site.data.published limit: include.limit %}
-<li><div class="label" lang="en">Okkama · EN</div><div><a class="title-link" href="{{ post.url }}" lang="en">{{ post.title | escape }} ↗</a><p>{{ post.description | escape }}</p></div></li>
+<li><div class="label" lang="en">Okkama</div><div><a class="title-link" href="{{ post.url }}" lang="en">{{ post.title | escape }}</a><p>{{ post.description | escape }}</p></div></li>
 {% endfor %}
 </ul>

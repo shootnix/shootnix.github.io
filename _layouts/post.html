@@ -2,9 +2,9 @@
 layout: default
 ---
 <article class="page prose">
-<a class="kicker" href="{{ '/articles/' | relative_url }}">← Все статьи</a>
+<a class="kicker" href="{{ '/articles/' | relative_url }}">All articles</a>
 <h1>{{ page.title | escape }}</h1>
-<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d.%m.%Y" }}</time>
+<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%b %-d, %Y" }}</time>
 {% if page.description %}<p class="intro">{{ page.description | escape }}</p>{% endif %}
 {{ content }}
 </article>

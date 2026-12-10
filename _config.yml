@@ -1,8 +1,8 @@
 title: Alex Poe
-description: Записки о бэкенде, архитектуре и дизайне языков программирования.
+description: Notes on backend development, software architecture, and programming languages.
 url: https://shootnix.github.io
 baseurl: ""
-lang: ru
+lang: en
 timezone: Asia/Qostanay
 permalink: /articles/:title/
 markdown: kramdown
