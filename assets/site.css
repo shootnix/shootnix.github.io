@@ -31,11 +31,8 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
   gap: clamp(1.25rem, 4vw, 3rem);
   padding: clamp(1.65rem, 4.5vw, 3.6rem) 0 clamp(1.5rem, 4vw, 2.7rem);
   border-top: 3px double var(--line);
-  border-bottom: 1px solid var(--line);
 }
 .kicker, .label { font: .71rem/1.5 var(--mono); letter-spacing: .09em; text-transform: uppercase; color: var(--accent); }
-.hero-kicker { display: flex; align-items: center; gap: .45rem; margin: 0; }
-.hero-kicker::before { content: ""; width: 16px; height: 16px; background: url('flourish.svg') center/contain no-repeat; filter: brightness(.7); }
 h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.08; letter-spacing: -.045em; }
 h1 { font-size: clamp(3.05rem, 8vw, 6rem); margin: .13em 0 .27em; }
 .hero h1 { font-size: clamp(2.05rem, 4.9vw, 3.7rem); margin: .24em 0 .32em; }
@@ -45,6 +42,7 @@ h1 { font-size: clamp(3.05rem, 8vw, 6rem); margin: .13em 0 .27em; }
 .margin a { color: var(--ink); display: block; margin-top: .3rem; font: 1.6rem/1.15 var(--serif); }
 .margin p, .reading p, .note { color: var(--muted); margin: .3rem 0 0; }
 .margin p { font-size: .88rem; }
+.engraved-break { border: 0; height: 24px; margin: 0; background: url('engraved-divider.svg') center / 80px 24px no-repeat, linear-gradient(var(--line),var(--line)) left center / calc(50% - 49px) 1px no-repeat, linear-gradient(var(--line),var(--line)) right center / calc(50% - 49px) 1px no-repeat; }
 .section { padding: 2.25rem 0 2.5rem; }
 .section-head { padding-bottom: .75rem; border-bottom: 3px double var(--line); }
 .section-head h2 { margin: 0; }
