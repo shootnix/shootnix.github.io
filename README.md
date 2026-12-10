@@ -6,6 +6,10 @@ Personal site built with Jekyll and hosted on GitHub Pages.
 
 Copy `_drafts/example.md` to `_posts/YYYY-MM-DD-slug.md`. Update the title, summary, and text. Once the commit reaches main, GitHub Pages builds the site and includes the article on the homepage, in the archive, and in the Atom feed. Files left in `_drafts` aren’t included in the public build.
 
+## Add a project
+
+Add a name, URL, and short description to `_data/projects.yml`. The homepage displays entries in the order listed there.
+
 ## Site settings
 
 The draft is public by URL, with a `noindex` directive. Change `draft_site` to false in `_config.yml` when it’s ready for indexing.

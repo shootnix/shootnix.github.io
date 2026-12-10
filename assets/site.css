@@ -27,7 +27,7 @@ a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
 .hero {
   display: grid;
   grid-template-columns: minmax(0,1fr) minmax(11rem,14rem);
-  align-items: end;
+  align-items: center;
   gap: clamp(1.25rem, 4vw, 3rem);
   padding: clamp(1.65rem, 4.5vw, 3.6rem) 0 clamp(1.5rem, 4vw, 2.7rem);
   border-top: 3px double var(--line);
@@ -79,3 +79,7 @@ h2 { font-size: clamp(1.85rem, 4.3vw, 2.65rem); margin: .3rem 0 .8rem; }
   .page { padding-top: 2rem; }
   .portrait-mat { float: none; width: min(11.5rem, 100%); margin: .75rem 0 1.5rem; }
 }
+
+.projects .kicker { margin: 0; }
+.project-list { padding: 0; margin: .65rem 0 0; list-style: none; }
+.project-list li + li { margin-top: .8rem; }

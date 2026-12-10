@@ -1,0 +1,6 @@
+- name: Okkama
+  url: https://okkama-lang.github.io/
+  description: A programming language I’m building. It seemed like a small project at the time.
+- name: Elegant::Perl
+  url: https://github.com/shootnix/elegant-perl
+  description: A framework for object-oriented Perl with small objects and explicit contracts.
