@@ -1,0 +1,14 @@
+---
+layout: default
+title: Фотографии
+---
+<section class="page prose">
+<p class="kicker">Уличная фотография</p><h1>Город на плёнку</h1>
+<p class="intro">Старые стены, следы ремонта, вывески, которые пережили своих хозяев. Снимаю такие вещи на чёрно-белую плёнку.</p>
+{% if site.data.photos and site.data.photos.size > 0 %}
+<div class="gallery">{% for photo in site.data.photos %}
+<figure><a href="{{ photo.src | relative_url }}"><img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy"></a>
+{% if photo.caption %}<figcaption>{{ photo.caption | escape }}</figcaption>{% endif %}</figure>
+{% endfor %}</div>
+{% else %}<p class="note">Первую подборку ещё собираю.</p>{% endif %}
+</section>

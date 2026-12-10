@@ -1,0 +1,19 @@
+---
+layout: default
+---
+<section class="hero" aria-labelledby="title">
+<div>
+<p class="kicker">Личный сайт / инженерные заметки</p>
+<h1 id="title">Alex Poe<span>.</span></h1>
+<p class="intro">Я Александр Пономарёв. Пишу бэкенд и делаю Okkama, свой язык программирования. Здесь буду писать о языках, архитектуре и о том, как код меняется вместе с задачей.</p>
+</div>
+<aside class="margin"><span class="kicker">Сейчас в работе</span><a href="https://okkama-lang.github.io/">Okkama ↗</a><p>Язык, компилятор, рантайм и инструменты вокруг них.</p></aside>
+</section>
+<section class="section">
+<div class="section-head"><h2>Статьи</h2><a href="{{ '/articles/' | relative_url }}">Весь архив →</a></div>
+{% if site.posts.size > 0 %}{% include reading.html limit=4 %}{% else %}<p class="note">Из уже опубликованного на сайте Okkama:</p>{% include external.html limit=3 %}{% endif %}
+</section>
+<section class="section split">
+<div><p class="kicker">Работа</p><h2>Чем занимаюсь</h2><p>Бэкенд на Perl и Go, платёжные системы, архитектура и рефакторинг. Люблю разбираться, где в коде спрятаны бизнес-правила и что реально мешает их менять.</p><a href="{{ '/about/' | relative_url }}">Обо мне →</a></div>
+<div><p class="kicker">Вне кода</p><h2>Город на плёнку</h2><p>Снимаю улицы и старые стены на чёрно-белую плёнку. Интересно замечать, что у города остаётся на виду, когда всё вокруг обновляется.</p><a href="{{ '/photo/' | relative_url }}">Фотографии →</a></div>
+</section>

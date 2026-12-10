@@ -1,0 +1,5 @@
+<ul class="reading">
+{% for post in site.posts limit: include.limit %}
+<li><div class="label"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d.%m.%Y" }}</time></div><div><a class="title-link" href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>{% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}</div></li>
+{% endfor %}
+</ul>

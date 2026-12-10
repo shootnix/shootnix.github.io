@@ -1,0 +1,16 @@
+title: Alex Poe
+description: Записки о бэкенде, архитектуре и дизайне языков программирования.
+url: https://shootnix.github.io
+baseurl: ""
+lang: ru
+timezone: Asia/Qostanay
+permalink: /articles/:title/
+markdown: kramdown
+draft_site: true
+exclude: [README.md]
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
