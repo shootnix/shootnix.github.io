@@ -5,7 +5,10 @@ title: About
 <section class="page prose" markdown="1">
 <p class="kicker">Alexander Ponomarev / shootnix</p>
 
-# About
+<div class="about-heading">
+<h1>About</h1>
+<img class="portrait" src="{{ '/assets/alex-poe.webp' | relative_url }}" width="64" height="64" alt="Portrait of Alexander Ponomarev">
+</div>
 
 I’m a backend developer. Most of my work is in Perl and Go. I’ve worked on payment processing and recurring billing, including retries, partial operations, and changes to existing billing rules.
 
